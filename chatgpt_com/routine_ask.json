@@ -1,0 +1,49 @@
+{
+	"name": "chatgpt_ask",
+	"description": "",
+	"params": {
+		"question": {
+			"description": "",
+			"default": "",
+			"kind": "str"
+		}
+	},
+	"url": "https://www.chatgpt.com",
+	"render": true,
+	"actions": [
+		{
+			"typ": "actionWaitForAndSelect",
+			"v0": "//textarea[@name='prompt']",
+			"v1": "2"
+		},
+		{
+			"typ": "actionType",
+			"v0": "||question||",
+			"v1": ""
+		},
+		{
+			"typ": "actionType",
+			"v0": "\r",
+			"v1": ""
+		},
+		{
+			"typ": "actionSleep",
+			"v0": "5",
+			"v1": ""
+		},
+		{
+			"typ": "actionSleep",
+			"v0": "5",
+			"v1": ""
+		},
+		{
+			"typ": "actionSleep",
+			"v0": "5",
+			"v1": ""
+		}
+	],
+	"pagination": null,
+	"extraction": "chatgpt_conversation",
+	"version": "0.4",
+	"type": "routine"
+}

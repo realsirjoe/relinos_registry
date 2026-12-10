@@ -1,0 +1,16 @@
+{
+	"name": "chatgpt_conversation",
+	"type": "extraction",
+	"description": "",
+	"domain": "",
+	"url": "https://chatgpt.com/uc/6b194c5e-e218-83ea-a07b-3400fc08232a",
+	"keyCount": 1,
+	"keyCoverage": 1.0,
+	"coverageScore": 1.0,
+	"extraction": {
+		"conversation": {
+			"$xpath": "//*[@aria-label='Conversation']",
+			"$format": "md"
+		}
+	}
+}
