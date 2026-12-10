@@ -1,0 +1,28 @@
+{
+	"name": "ft_com_home",
+	"type": "extraction",
+	"description": "",
+	"domain": "",
+	"url": "https://www.ft.com/",
+	"keyCount": 217,
+	"keyCoverage": 0.7235023041474654,
+	"coverageScore": 0.7222222222222222,
+	"extraction": {
+		"articles": {
+			"$xpath": "//*[contains(@class, 'story-group__article story-group__article--')]",
+			"$list": true,
+			"title": {
+				"$xpath": ".//*[@data-trackable='heading-link']"
+			},
+			"url": {
+				"$xpath": ".//*[@data-trackable='heading-link']/@href"
+			},
+			"text": {
+				"$xpath": ".//*[@data-trackable='standfirst-link']"
+			},
+			"image": {
+				"$xpath": ".//img/@src"
+			}
+		}
+	}
+}
