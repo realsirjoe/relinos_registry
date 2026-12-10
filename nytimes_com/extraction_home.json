@@ -1,0 +1,34 @@
+{
+	"name": "nytimes_com_home",
+	"type": "extraction",
+	"description": "",
+	"domain": "",
+	"url": "https://www.nytimes.com/",
+	"keyCount": 481,
+	"keyCoverage": 0.5280665280665281,
+	"coverageScore": 0.5270833333333333,
+	"extraction": {
+		"articles": {
+			"$xpath": "//*[@data-tpl='lb']",
+			"$list": true,
+			"title": {
+				"$xpath": ".//*[@data-tpl='h']"
+			},
+			"category": {
+				"$xpath": ".//*[@data-tpl='f']"
+			},
+			"url": {
+				"$xpath": ".//*[@data-tpl='l']/@href"
+			},
+			"body": {
+				"$xpath": ".//*[@data-tpl='bo']"
+			},
+			"readingTime": {
+				"$xpath": ".//*[@data-ttr='1']"
+			},
+			"image": {
+				"$xpath": ".//img/@src"
+			}
+		}
+	}
+}
