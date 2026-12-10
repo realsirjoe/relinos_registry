@@ -1,0 +1,36 @@
+{
+	"name": "walmart_com_search_results",
+	"type": "extraction",
+	"description": "",
+	"domain": "",
+	"url": "https://www.walmart.com/search?q=lego",
+	"keyCount": 385,
+	"keyCoverage": 0.948051948051948,
+	"coverageScore": 0.9479166666666666,
+	"extraction": {
+		"results": {
+			"$xpath": "//*[@data-dca-ctx='itemTile']",
+			"name": {
+				"$xpath": ".//*[@data-test-id='gpt-global-product-title']"
+			},
+			"url": {
+				"$xpath": ".//a/@href"
+			},
+			"image": {
+				"$xpath": ".//*[@data-testid='productTileImage']/@src"
+			},
+			"priceCent": {
+				"$xpath": ".//*[@data-testid='unified-global-product-price']",
+				"$extract": "(?:Now)?\\$(\\d+(?:\\.[\\d]+)?).*"
+			},
+			"rating": {
+				"$xpath": ".//*[@data-testid='product-ratings']",
+				"$extract": "(\\d+(?:\\.[\\d]+)?) out of 5 stars"
+			},
+			"reviewCount": {
+				"$xpath": ".//*[@data-testid='product-reviews']"
+			},
+			"$list": true
+		}
+	}
+}
