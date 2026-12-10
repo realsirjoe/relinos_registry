@@ -1,0 +1,84 @@
+{
+	"name": "netflix_com_login",
+	"description": "",
+	"params": {
+		"email": {
+			"description": "",
+			"default": "",
+			"kind": "str"
+		},
+		"otpEmail": {
+			"description": "",
+			"default": "",
+			"kind": "str"
+		},
+		"otpEmailPassword": {
+			"description": "",
+			"default": "",
+			"kind": "str"
+		}
+	},
+	"url": "https://netflix.com",
+	"render": true,
+	"actions": [
+		{
+			"typ": "actionWaitForAndSelect",
+			"v0": "//*[@data-uia='header-login-link']",
+			"v1": "10"
+		},
+		{
+			"typ": "actionClick",
+			"v0": "",
+			"v1": ""
+		},
+		{
+			"typ": "actionSleep",
+			"v0": "2",
+			"v1": ""
+		},
+		{
+			"typ": "actionWaitForAndSelect",
+			"v0": "//*[@autocomplete='email']",
+			"v1": "10"
+		},
+		{
+			"typ": "actionType",
+			"v0": "||email||",
+			"v1": ""
+		},
+		{
+			"typ": "actionKeyboardEnter",
+			"v0": "",
+			"v1": ""
+		},
+		{
+			"typ": "actionWaitForAndSelect",
+			"v0": "//*[@autocomplete='one-time-code']",
+			"v1": "10"
+		},
+		{
+			"typ": "actionFillOTP",
+			"v0": "||otpEmail||",
+			"v1": "||otpEmailPassword||"
+		},
+		{
+			"typ": "actionSleep",
+			"v0": "1",
+			"v1": ""
+		},
+		{
+			"typ": "actionWaitForAndSelect",
+			"v0": "(//*[@data-uia='profile-selector']/button)[1]",
+			"v1": "10"
+		},
+		{
+			"typ": "actionClick",
+			"v0": "",
+			"v1": ""
+		}
+	],
+	"pagination": null,
+	"extraction": "",
+	"version": "0.4",
+	"type": "routine"
+}

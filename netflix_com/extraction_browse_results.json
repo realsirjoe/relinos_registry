@@ -1,0 +1,42 @@
+{
+	"name": "netflix_com_browse_results",
+	"type": "extraction",
+	"description": "",
+	"domain": "",
+	"url": "https://www.netflix.com/browse/genre/3276033?bc=34399",
+	"keyCount": 169,
+	"keyCoverage": 1.0,
+	"coverageScore": 1.0,
+	"extraction": {
+		"categorizedResults": {
+			"$xpath": "//*[@data-uia='browse-page-sections']/section",
+			"$list": true,
+			"title": {
+				"$xpath": ".//h2"
+			},
+			"results": {
+				"$xpath": ".//*[@data-uia='standard-card']",
+				"title": {
+					"$xpath": "./@aria-label"
+				},
+				"links": {
+					"$xpath": "./@href"
+				},
+				"image": {
+					"$xpath": ".//img/@src"
+				},
+				"$list": true
+			}
+		},
+		"links": {
+			"$xpath": "//a[contains(@href, '/browse') and not(contains(@href, '/browse?jbv='))]",
+			"$list": true,
+			"url": {
+				"$xpath": "./@href"
+			},
+			"text": {
+				"$xpath": ".//*"
+			}
+		}
+	}
+}
