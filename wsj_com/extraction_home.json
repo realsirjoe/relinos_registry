@@ -1,0 +1,31 @@
+{
+	"name": "wsj_com_home",
+	"type": "extraction",
+	"description": "",
+	"domain": "",
+	"url": "https://www.wsj.com/",
+	"keyCount": 56,
+	"keyCoverage": 0.8392857142857143,
+	"coverageScore": 0.8363636363636363,
+	"extraction": {
+		"articles": {
+			"$xpath": "//*[contains(@data-parsely-slot, 'visual-eleven-article')]",
+			"$list": true,
+			"title": {
+				"$xpath": ".//*[@data-testid='flexcard-headline']"
+			},
+			"url": {
+				"$xpath": ".//a/@href"
+			},
+			"text": {
+				"$xpath": ".//*[@data-testid='flexcard-text']"
+			},
+			"postedAgo": {
+				"$xpath": ".//*[@data-testid='timestamp-text']"
+			},
+			"commentsCount": {
+				"$xpath": ".//*[contains(@class, 'CommentsLink')]"
+			}
+		}
+	}
+}
