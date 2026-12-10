@@ -1,0 +1,114 @@
+{
+	"name": "namelix_com_name_generator_results",
+	"type": "extraction",
+	"description": "",
+	"domain": "",
+	"url": "namelix.com/app/",
+	"keyCount": 210,
+	"keyCoverage": 0.40476190476190477,
+	"coverageScore": 0.0,
+	"extraction": {
+		"TreeRoot": {
+			"$xpath": "/html",
+			"PageTitle": {
+				"$xpath": ""
+			},
+			"Status": {
+				"$xpath": "./body/div/div/div/h2/span[@id='loading_percent']"
+			},
+			"StatusMessage": {
+				"$xpath": "./body/div/div/div/h2/span[@id='loading_message']"
+			},
+			"Navigation": {
+				"$xpath": "",
+				"Primary": {
+					"$xpath": "./body/div/div/ul/li[contains(@class, 'nav-item')]",
+					"label": {
+						"$xpath": "./a[contains(@class, 'btn btn-dark')]"
+					},
+					"url": {
+						"$xpath": ""
+					},
+					"$list": true
+				},
+				"Categories": {
+					"$xpath": "./body/div/div/div/div/div/div/button[contains(@class, 'btn category-btn single')]",
+					"$list": true
+				}
+			},
+			"GeneratedNames": {
+				"$xpath": "./body/div/div/div/div/div/div[contains(@class, 'logo-wrapper')]",
+				"name": {
+					"$xpath": "./div/div/span[contains(@class, 'description')]"
+				},
+				"tldBadge": {
+					"$xpath": "./div/span/span/span/span[contains(@class, 'domain-expansion')]"
+				},
+				"links": {
+					"$xpath": "",
+					"moreInfo": {
+						"$xpath": ""
+					},
+					"logos": {
+						"$xpath": ""
+					},
+					"domains": {
+						"$xpath": ""
+					}
+				},
+				"$list": true
+			},
+			"FeedbackSection": {
+				"$xpath": "",
+				"title": {
+					"$xpath": ""
+				},
+				"shareFeedbackLabel": {
+					"$xpath": "./body/div/div/div/div/button[@class='btn btn-primary btn-block']"
+				}
+			},
+			"AnalysisPanel": {
+				"$xpath": "",
+				"closeLabel": {
+					"$xpath": ""
+				},
+				"USPTOTrademarkSearch": {
+					"$xpath": "",
+					"title": {
+						"$xpath": "./body/div/div/div/div/div/div/div/div/h5[@id='info_trademark_title']"
+					},
+					"statusMessage": {
+						"$xpath": "./body/div/div/div/div/div/div/div/div/div/div/span[@class='opacity-50']"
+					},
+					"loadingMessage": {
+						"$xpath": ""
+					}
+				},
+				"AIFeedback": {
+					"$xpath": "",
+					"title": {
+						"$xpath": "./body/div/div/div/div/div/div/div/div/h5[@id='info_feedback_title']"
+					},
+					"warningTitle": {
+						"$xpath": "./body/div/div/div/div/div/div/div/div/div/button[@class='btn mb-1 mr-2 badge badge-soft-warning']"
+					},
+					"warningText": {
+						"$xpath": "./body/div/div/div/div/div/div/div/div/div/span[@class='text-warning']"
+					},
+					"loadingMessage": {
+						"$xpath": ""
+					}
+				},
+				"DomainAvailability": {
+					"$xpath": "",
+					"title": {
+						"$xpath": "./body/div/div/div/div/div/div/div/div/h5[@id='info_domain_title']"
+					},
+					"loadingMessage": {
+						"$xpath": ""
+					}
+				}
+			}
+		}
+	}
+}

@@ -1,0 +1,84 @@
+{
+	"name": "namelix_search",
+	"description": "searches namelix.com for good brand names for ones business",
+	"params": {
+		"search_keywords": {
+			"description": "keywords matching target business",
+			"default": "",
+			"kind": "str"
+		}
+	},
+	"url": "https://namelix.com/app",
+	"render": true,
+	"actions": [
+		{
+			"typ": "actionWaitForAndSelect",
+			"v0": "//input[@id='style-brandable']",
+			"v1": "5"
+		},
+		{
+			"typ": "actionClick",
+			"v0": "",
+			"v1": ""
+		},
+		{
+			"typ": "actionWaitForAndSelect",
+			"v0": "//*[@class='nav-link btn-success']",
+			"v1": "5"
+		},
+		{
+			"typ": "actionClick",
+			"v0": "",
+			"v1": ""
+		},
+		{
+			"typ": "actionWaitForAndSelect",
+			"v0": "//input[@id='radio-random-high']",
+			"v1": "5"
+		},
+		{
+			"typ": "actionClick",
+			"v0": "",
+			"v1": ""
+		},
+		{
+			"typ": "actionWaitForAndSelect",
+			"v0": "//*[@class='nav-link btn-success']",
+			"v1": "5"
+		},
+		{
+			"typ": "actionClick",
+			"v0": "",
+			"v1": ""
+		},
+		{
+			"typ": "actionWaitForAndSelect",
+			"v0": "//*[@id='keywords']",
+			"v1": "5"
+		},
+		{
+			"typ": "actionType",
+			"v0": "||search_keywords||",
+			"v1": ""
+		},
+		{
+			"typ": "actionWaitForAndSelect",
+			"v0": "//*[@class='nav-link btn-primary']",
+			"v1": "5"
+		},
+		{
+			"typ": "actionClick",
+			"v0": "",
+			"v1": ""
+		},
+		{
+			"typ": "actionWaitForAndSelect",
+			"v0": "//*[@class='logo-info']",
+			"v1": "20"
+		}
+	],
+	"pagination": null,
+	"extraction": "",
+	"version": "0.4",
+	"type": "routine"
+}
