@@ -1,0 +1,34 @@
+{
+	"name": "bbc_com_home",
+	"type": "extraction",
+	"description": "",
+	"domain": "",
+	"url": "https://www.bbc.com/",
+	"keyCount": 187,
+	"keyCoverage": 0.7058823529411765,
+	"coverageScore": 0.7043010752688171,
+	"extraction": {
+		"results": {
+			"$xpath": "//*[@data-testid='westminster-card' or @data-testid='dundee-card']",
+			"$list": true,
+			"title": {
+				"$xpath": ".//*[@data-testid='card-headline']"
+			},
+			"url": {
+				"$xpath": ".//a[@data-testid='internal-link']/@href"
+			},
+			"description": {
+				"$xpath": ".//*[@data-testid='card-description']"
+			},
+			"lastUpdated": {
+				"$xpath": ".//*[@data-testid='card-metadata-lastupdated']"
+			},
+			"category": {
+				"$xpath": ".//*[@data-testid='card-metadata-tag']"
+			},
+			"image": {
+				"$xpath": ".//img/@src"
+			}
+		}
+	}
+}
