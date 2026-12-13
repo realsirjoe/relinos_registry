@@ -19,6 +19,6 @@
 	],
 	"pagination": null,
 	"extraction": "reddit_com_post",
-	"version": "0.4",
+	"version": "0.8",
 	"type": "routine"
 }

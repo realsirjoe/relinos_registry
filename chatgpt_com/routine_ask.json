@@ -44,6 +44,6 @@
 	],
 	"pagination": null,
 	"extraction": "chatgpt_conversation",
-	"version": "0.4",
+	"version": "0.8",
 	"type": "routine"
 }

@@ -48,6 +48,6 @@
 		"clickDelaySeconds": "2"
 	},
 	"extraction": "google_com_search_results",
-	"version": "0.4",
+	"version": "0.8",
 	"type": "routine"
 }

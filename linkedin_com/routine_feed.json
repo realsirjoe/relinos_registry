@@ -24,6 +24,6 @@
 	],
 	"pagination": null,
 	"extraction": "linkedin_com_feed_results",
-	"version": "0.4",
+	"version": "0.8",
 	"type": "routine"
 }
